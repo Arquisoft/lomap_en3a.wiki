@@ -1,0 +1,16 @@
+# Meetings
+
+In this sidebar we will publish a record of all the meetings done, ordered by date.
+
+### February
+* [Meeting-02-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-02-02-2023)
+* [Meeting-10-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-10-02-2023)
+* [Meeting-16-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-16-02-2023)
+* [Meeting-17-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-17-02-2023)
+* [Meeting-22-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-22-02-2023)
+* [Meeting-23-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-23-02-2023)
+* [Meeting-27-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-27-02-2023)
+
+### March
+* [Meeting-02-03-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-02-03-2023)
+* [Meeting-09-03-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-09-03-2023)
