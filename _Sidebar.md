@@ -21,3 +21,4 @@ In this sidebar we will publish a record of all the meetings done, ordered by da
 
 ### April
 * [Meeting-05-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-05-04-2023)
+* [Meeting-13-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-13-04-2023)
