@@ -1,7 +1,7 @@
 # Meetings
-![Icons8_flat_planner_calendar](https://user-images.githubusercontent.com/98907563/231870000-ddcc1545-9193-4363-820c-7a4825b1134d.png)
-
 In this sidebar we will publish a record of all the meetings done, ordered by date.
+
+![Icons8_flat_planner_calendar](https://user-images.githubusercontent.com/98907563/231870000-ddcc1545-9193-4363-820c-7a4825b1134d.png)
 
 ### February
 * [Meeting-02-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-02-02-2023)
