@@ -1,5 +1,6 @@
 # Meetings 
-![Icons8_flat_planner_calendar](https://user-images.githubusercontent.com/98907563/231870000-ddcc1545-9193-4363-820c-7a4825b1134d.png)
+![calendar_logo](https://user-images.githubusercontent.com/98907563/231871730-1178ef46-f7ae-4023-90fb-802687e32913.png)
+
 
 ### February
 * [Meeting-02-02-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-02-02-2023)
