@@ -22,3 +22,4 @@
 ### April
 * [Meeting-05-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-05-04-2023)
 * [Meeting-13-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-13-04-2023)
+* [Meeting-17-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-17-04-2023)
