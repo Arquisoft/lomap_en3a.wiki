@@ -1,5 +1,5 @@
 # Meetings 
-![calendar_logo](https://user-images.githubusercontent.com/98907563/231871730-1178ef46-f7ae-4023-90fb-802687e32913.png)
+![calendar_logo](https://user-images.githubusercontent.com/98907563/233045980-0f58262f-6c9b-45be-8bd6-4dab98081766.png)
 
 
 ### February
