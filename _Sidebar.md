@@ -23,6 +23,7 @@
 * [Meeting-05-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-05-04-2023)
 * [Meeting-17-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-17-04-2023)
 * [Meeting-20-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-20-04-2023)
+* [Meeting-27-04-2023](https://github.com/Arquisoft/lomap_en3a/wiki/Meeting-27-04-2023)
 
 # Feedbacks
 
